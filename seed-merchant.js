@@ -1,13 +1,7 @@
 const { PrismaClient } = require('@prisma/client');
 const crypto = require('crypto');
 
-const prisma = new PrismaClient({
-    datasources: {
-        db: {
-            url: "file:./dev.db"
-        }
-    }
-});
+const prisma = new PrismaClient();
 
 async function main() {
     try {
